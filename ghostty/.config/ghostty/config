@@ -1,0 +1,63 @@
+# =========================================================
+#  Ghostty Configuration
+#  Author: Abhishek Yadav
+#  Location: ~/.config/ghostty/config
+# =========================================================
+
+
+# =======================
+# Shell
+# =======================
+shell-integration-features = no-cursor
+
+
+# =======================
+# Window
+# =======================
+window-theme                     = ghostty
+window-width                     = 108
+window-height                    = 30
+window-padding-x                 = 7
+window-padding-y                 = 7
+gtk-titlebar                     = false
+gtk-titlebar-hide-when-maximized = true
+gtk-wide-tabs                    = false
+gtk-toolbar-style                = flat
+
+# window-show-tab-bar            = auto
+# gtk-titlebar-style             = tabs
+
+
+# =======================
+# Appearance / Theme
+# =======================
+theme                       = TokyoNight Night
+palette                     = 35=#00AFA5
+cursor-style-blink          = false
+mouse-hide-while-typing     = true
+
+
+# =======================
+# Fonts
+# =======================
+font-size                   = 11.5
+
+font-family                 = JetBrainsMono Nerd Font
+font-style                  = Regular
+
+font-family-bold            = JetBrainsMono Nerd Font
+font-style-bold             = Heavy
+
+font-family-italic          = JetBrainsMono Nerd Font
+font-style-italic           = Heavy Italic
+
+font-family-bold-italic     = JetBrainsMono Nerd Font
+font-style-bold-italic      = Heavy Italic
+
+
+# =======================
+# Quick Terminal (Disabled)
+# =======================
+# quick-terminal-position   = "top"
+# quick-terminal-autohide   = false
+# keybind                   = ctrl+a=toggle_quick_terminal

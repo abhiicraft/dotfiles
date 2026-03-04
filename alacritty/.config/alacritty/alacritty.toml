@@ -1,0 +1,49 @@
+general.import = [
+    "~/.config/alacritty/themes/themes/tokyo_night.toml"
+    # "~/.config/alacritty/themes/themes/tokyo_night_enhanced.toml"
+    # "~/.config/alacritty/themes/themes/gruvbox_material_hard_dark.toml"
+    # "~/.config/alacritty/themes/themes/catppuccin_mocha.toml"
+]
+
+[env]
+TERM = "xterm-256color"
+
+[window]
+decorations = "None"
+dynamic_padding = false
+#dimensions = { columns = 81, lines = 24 }
+dimensions = { columns = 108, lines = 28 }
+#opacity = 0.95
+
+[selection]
+#save_to_clipboard = true
+
+[keyboard]
+bindings = [{ key = "F11", action = "ToggleFullscreen" }, 
+            { key = "Return", mods = "Control|Shift", action = "SpawnNewInstance" }]
+
+[window.padding]
+x = 10
+y = 6
+
+[font]
+size = 11.5
+
+  # JetBrains Mono Nerd Font
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "Heavy"
+
+[font.bold_italic]
+family = "JetBrainsMono Nerd Font"
+style = "Heavy Italic"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style = "Medium Italic"
+
+
